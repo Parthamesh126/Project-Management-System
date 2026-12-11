@@ -19,7 +19,7 @@ CREATE TABLE `employee` (
   `password` varchar(120) NOT NULL,
   `address` varchar(120) NOT NULL,
   `project` varchar(60) NOT NULL,
-  `image` int(50) NOT NULL,
+  `image` varchar(255) NOT NULL,
   `Date of Joining` varchar(50) NOT NULL DEFAULT current_timestamp(),
   `Date of Birth` varchar(50) NOT NULL DEFAULT current_timestamp(),
   `Gender` varchar(11) NOT NULL,

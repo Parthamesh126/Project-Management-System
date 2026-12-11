@@ -74,7 +74,7 @@ Database name: **signup**. Both tables use InnoDB, utf8mb4 and utf8mb4_general_c
 | password | VARCHAR(120) | Required; stores a bcrypt hash |
 | address | VARCHAR(120) | Required |
 | project | VARCHAR(60) | Required; assigned project name |
-| image | INT(50) | Original type; see compatibility note below |
+| image | VARCHAR(255) | Uploaded image filename |
 | Date of Joining | VARCHAR(50) | Required; defaults to current_timestamp() |
 | Date of Birth | VARCHAR(50) | Required; defaults to current_timestamp() |
 | Gender | VARCHAR(11) | Required |
@@ -136,7 +136,6 @@ Open http://localhost:5173. The API listens at http://localhost:8075. Keep the f
 
 ## Academic-version limitations
 
-- The original employee.image column is INT(50), while the upload route supplies a filename. Strict database mode can reject employee creation; permissive mode can coerce the filename and break image display. The supplied schema retains that original definition.
 - The employee edit form displays multiple fields, but the update endpoint saves only project. The date columns are not used by the active forms.
 - The project-information screen is static, and the employee Edit button has no handler.
 - Several employee endpoints do not enforce authentication or authorization. Administrator passwords are compared directly, and authentication cookies lack security flags appropriate for a production application.
