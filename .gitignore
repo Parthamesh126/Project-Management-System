@@ -1,0 +1,15 @@
+node_modules/
+dist/
+build/
+.env
+.env.*
+!.env.example
+*.log
+*.zip
+.vscode/
+.idea/
+.local-db/
+*Backup*/
+Employee images/
+Server/public/images/*
+!Server/public/images/.gitkeep
